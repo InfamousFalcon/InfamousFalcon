@@ -1,4 +1,4 @@
-# Hi, I'm HANDLE 👋
+# Hi, I'm InfamousFalcon 👋
 
 **Roblox Luau scripter.** I build secure, server-authoritative game systems that are hard to exploit and easy to maintain.
 
@@ -25,7 +25,7 @@
 
 | System | What it shows | Demo |
 | --- | --- | --- |
-| [Secure Shop](https://github.com/HANDLE/roblox-secure-shop) | Server-validated purchases, rate limiting, exploit testing | 🎬 coming soon |
+| [Secure Shop](https://github.com/InfamousFalcon/roblox-secure-shop) | Server-validated purchases, rate limiting, exploit testing | 🎬 coming soon |
 | Save and Inventory System | DataStores with session locking | 🚧 in progress |
 | Combat System | Hitboxes, abilities, cooldowns | 🚧 planned |
 | Round and Lobby Manager | Game loop, teams, intermission | 🚧 planned |
@@ -37,8 +37,8 @@
 
 ## Hire me
 
-- **Discord:** `DISCORD_HANDLE`
-- **Roblox:** [HANDLE](https://www.roblox.com/users/ROBLOX_USER_ID/profile)
+- **Discord:** InfamousFalcon
+- **Roblox:** [InfamousFalcon](https://www.roblox.com/users/VictoriusViblox/profile)
 - **Talent Hub / DevForum:** coming soon
 
 Send me what you need, your deadline and your budget, and I'll reply with a quote.
